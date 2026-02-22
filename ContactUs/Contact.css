@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Condensed";
+    src: url(shrift/Roboto_Condensed/static/RobotoCondensed-Light.ttf);
+}
+@font-face{
+    font-family: "CondensedMed";
+    src: url(shrift/Roboto_Condensed/static/RobotoCondensed-Regular.ttf);
+}
+.header{
+    width: 100vw;
+    height: 20vh;
+    background-color: #202020;
+}
+nav{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    justify-content: space-around;
+}
+.obs{
+    width: 25vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.asdasd ul{
+    font-family: "Condensed", sans-serif;
+    width: 20vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.asdasd ul a:hover{
+    text-decoration: underline;
+}
+.asdasd a{
+    color: white;
+    font-size: 20px;
+    list-style: none;
+    text-decoration: none;
+}
+.langueage{
+    font-family: "Condensed", sans-serif;
+    font-size: 20px;
+    color: white;
+}
+footer{
+    width: 100vw;
+    height: 80vh;
+    background-color: #202020;
+}
+.tabak{
+    width: 100vw;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Kontakt{
+    width: 30vw;
+    height: 5vh;
+    font-family: "Condensed", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+}
+.niz{
+    width: 60vw;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+.levchik{
+    width: 32vw;
+    height: 24vh;
+    font-family: "Condensed", sans-serif;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-size: 20px;
+    justify-content: space-evenly;
+}
+.meseng{
+    width: 23vw;
+    height: 12vh;
+    display: flex;
+    color: white;
+    font-family: "Condensed", sans-serif;
+    font-size: 20px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.fullkart{
+    width: 20vw;
+    display: flex;
+    justify-content: space-between;
+}
+.fullkart img{
+    width: 46px;
+    height: 46px;
+}
